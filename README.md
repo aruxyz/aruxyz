@@ -10,15 +10,6 @@
 
 Full Stack Engineer based in Indonesia. I work with TypeScript, Rust, and Solidity to build AI agents, onchain tools, and desktop apps.
 
-### Selected work
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [trauso](https://github.com/aruxyz/trauso) | Fast Terabox downloader | Rust, TypeScript |
-| [glint](https://github.com/aruxyz/glint) | Local game clip manager and timeline editor with GPU export | Tauri, Rust, React, FFmpeg |
-| [kicad-mcp](https://github.com/aruxyz/kicad-mcp) | KiCad MCP server for schematic, PCB, routing, and simulation workflows | Python |
-| Onchain tools | [slippage-sentinel](https://github.com/aruxyz/slippage-sentinel), [gasroute-oracle](https://github.com/aruxyz/gasroute-oracle), [crossdex-arbitrage-alert](https://github.com/aruxyz/crossdex-arbitrage-alert), [onchain-reputation-agent](https://github.com/aruxyz/onchain-reputation-agent) | TypeScript, Solidity |
-
 ### Languages
 
 <p>
