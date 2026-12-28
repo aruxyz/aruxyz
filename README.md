@@ -2,15 +2,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="Aru, Full Stack Engineer. I build AI agents, onchain tools, and desktop apps." width="1280" height="340">
+    <img src="assets/banner-light.svg" alt="Aru, Full Stack Engineer. TypeScript, Rust, and Solidity. Based in Indonesia." width="1280" height="300">
   </picture>
 </p>
 
 ### About
 
-Full Stack Engineer based in Indonesia. I build AI agents, onchain tools, and desktop apps with TypeScript, Rust, and Solidity.
-
-Right now I am building [trauso](https://github.com/aruxyz/trauso), a fast Terabox downloader in Rust, and [glint](https://github.com/aruxyz/glint), a local game clip manager for Windows.
+Full Stack Engineer based in Indonesia. I work with TypeScript, Rust, and Solidity to build AI agents, onchain tools, and desktop apps.
 
 ### Selected work
 
