@@ -19,6 +19,16 @@ Full Stack Engineer based in Indonesia. I work with TypeScript, Rust, and Solidi
 | [kicad-mcp](https://github.com/aruxyz/kicad-mcp) | KiCad MCP server for schematic, PCB, routing, and simulation workflows | Python |
 | Onchain tools | [slippage-sentinel](https://github.com/aruxyz/slippage-sentinel), [gasroute-oracle](https://github.com/aruxyz/gasroute-oracle), [crossdex-arbitrage-alert](https://github.com/aruxyz/crossdex-arbitrage-alert), [onchain-reputation-agent](https://github.com/aruxyz/onchain-reputation-agent) | TypeScript, Solidity |
 
+### Languages
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+    <img src="assets/languages-light.svg" alt="Languages across public repos: TypeScript 52.7%, Rust 27.6%, Python 14.7%, PowerShell 2.6%, CSS 1.5%, JavaScript 0.6%." width="1280" height="372">
+  </picture>
+</p>
+
 ### Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
